@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-CMOS · Punchline Republic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">PR</div>
+      <div>
+        <div class="brand-name">Punchline Republic</div>
+        <div class="brand-sub">AI-CMOS Dashboard</div>
+      </div>
+    </div>
+    <nav id="nav">
+      <button data-route="dashboard" class="active">◉ Dashboard</button>
+      <button data-route="calendar">▦ Calendar</button>
+      <button data-route="ideas">✎ Ideas <span class="badge">33</span></button>
+      <button data-route="production">▶ Production <span class="badge">3</span></button>
+      <button data-route="campaign">⚑ Campaign</button>
+      <button data-route="performance">◈ Performance <span class="badge" style="background:var(--panel-2);color:var(--muted)">–</span></button>
+      <button data-route="approvals">✓ Approvals</button>
+      <button data-route="docs">☰ Docs</button>
+    </nav>
+    <div class="side-foot">
+      <div>BREAKOUT SZN · 90 days</div>
+      <div class="muted">$0 organic · Policy C</div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <h1 id="page-title">Dashboard</h1>
+      <div class="topbar-actions">
+        <button id="theme-toggle" title="Toggle dark / light theme">◐ Light</button>
+        <div id="countdown" class="pill">…</div>
+      </div>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
