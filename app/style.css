@@ -241,3 +241,18 @@ a.btn:hover { border-color: var(--accent); color: var(--accent); }
   min-height: 220px; display: grid; place-items: center; color: var(--muted);
   text-align: center; padding: 24px; background: var(--panel);
 }
+
+/* ── Real forms ── */
+.form-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.form-row input, .form-row select {
+  background: var(--panel-2); border: 1px solid var(--line); color: var(--text);
+  padding: 9px 12px; border-radius: 9px; font: inherit; font-size: .88rem; min-width: 0;
+}
+.form-row input:focus, .form-row select:focus { outline: none; border-color: var(--accent); }
+.form-row input[type="number"] { width: 120px; }
+.status-select {
+  background: var(--panel-2); border: 1px solid var(--line); color: var(--text);
+  padding: 6px 9px; border-radius: 8px; font: inherit; font-size: .8rem; font-weight: 700;
+}
+.status-select:focus { outline: none; border-color: var(--accent); }
+tfoot td { border-top: 2px solid var(--line); }

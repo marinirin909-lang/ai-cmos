@@ -22,3 +22,18 @@
 
 - Day 1 complete (2026-12-06) — all core artifacts approved
 - Launch: **2026-12-08** · Campaign: BREAKOUT SZN (90-day, 1M+ view goal)
+- **Real app live** (2026-12-07): backend + persistent data store
+
+## Running the real app
+
+```bash
+cd ai-cmos
+python3 server.py        # serves http://localhost:8080/app/
+```
+
+- **No dependencies** — Python 3 stdlib only
+- State lives in `data/*.json`; every change writes an audit line to `data/execution_log.jsonl`
+- Approvals also append to `approvals/APPROVAL_QUEUE.md` (permanent knowledge-base record)
+- Calendar statuses follow the approved workflow (validated transitions only)
+- Performance metrics are stored **only** when the owner enters real platform numbers — never estimated
+- Deploy: run `server.py` on any Python host (VPS, Render, Railway) — the dashboard is the app

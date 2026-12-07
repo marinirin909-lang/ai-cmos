@@ -1,0 +1,5 @@
+[
+  {"id":"PR-001","title":"One More Episode","publish":"Tue Dec 8","cover":"../production/PR-001_cover.png","script":"../production/PR-001_ONE_MORE_EPISODE.md","hook":"POV: you said “one more episode” six hours ago.","twist":"But this one's NEW… doesn't count.","platform":"TikTok-first → all 3","approved":true},
+  {"id":"PR-002","title":"Aunty Job Interview","publish":"Fri Dec 11","cover":"../production/PR-002_cover.png","script":"../production/PR-002_AUNTY_JOB_INTERVIEW.md","hook":"Aunty asking what I do — different answer every time.","twist":"Next gathering: “Ini anak saya… kerja CIA.”","platform":"Reels-first → all 3","approved":true},
+  {"id":"PR-003","title":"BM Subtitles","publish":"Wed Dec 9","cover":"../production/PR-003_cover.png","script":"../production/PR-003_BM_SUBTITLES.md","hook":"Mom switches to BM at full speed — even I need subtitles.","twist":"Full-speed BM… then flawless English: “So, you eat or not?”","platform":"TikTok-first → all 3","approved":true}
+]

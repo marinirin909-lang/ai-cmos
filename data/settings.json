@@ -1,0 +1,50 @@
+{
+  "brand": {
+    "name": "Punchline Republic",
+    "tagline": "Scroll for the joke. Stay for the twist.",
+    "campaign": "BREAKOUT SZN",
+    "mission": "Land one 1M+ view video in 90 days",
+    "goal": "1M+",
+    "launchDate": "2026-12-08",
+    "campaignEnd": "2027-03-08",
+    "cadence": "5 posts / week",
+    "budget": "$0 organic",
+    "language": "English + Bahasa Melayu",
+    "platforms": ["TikTok", "YouTube Shorts", "Instagram Reels"],
+    "audience": "Malaysian identity, global legible · all ages · 3 platforms equal",
+    "policy": "Policy C — pre-approved calendar publishing (inactive until integrations exist)"
+  },
+  "pillars": [
+    {"id":"relatable","name":"Relatable Skits","share":35,"role":"Share engine"},
+    {"id":"trend","name":"Trend Hijack","share":25,"role":"Reach velocity"},
+    {"id":"bilingual","name":"Bilingual Wordplay","share":20,"role":"Differentiator / moat"},
+    {"id":"interactive","name":"Interactive / Comment Corner","share":10,"role":"Engagement loop"},
+    {"id":"lore","name":"Creator Lore / BTS","share":10,"role":"Fan depth / retention"},
+    {"id":"brand","name":"Brand Content","share":0,"role":"Milestone moments"}
+  ],
+  "segments": [
+    {"id":"S1","name":"MY Heart","role":"Loyalty engine","desc":"Malaysians + diaspora, all ages — shares, comments, tag-culture"},
+    {"id":"S2","name":"Global Stage","role":"Scale engine","desc":"Worldwide scrollers, any age — the 1M+ path"},
+    {"id":"S3","name":"SEA Neighbors","role":"Bonus crossover","desc":"Culturally adjacent viewers — never at S1/S2's expense"}
+  ],
+  "phases": [
+    {"name":"Phase 1 — Launch","dates":"Dec 8 – Dec 20","focus":"Bank 6→10 · channels live · matrix-test formats","gate":"≥9 posts + baselines captured"},
+    {"name":"Phase 2 — Test & Learn","dates":"Dec 21 – Jan 10","focus":"Weekly experiments · kill losers · scale winners","gate":"Repeatable winning format (own 90th pct, twice)"},
+    {"name":"Phase 3 — Press the Advantage","dates":"Jan 11 – Mar 8","focus":"70% capacity on proven format · remix ladder","gate":"1M+ views 🎯 (fallback: 3×100k + 10k followers)"}
+  ],
+  "performance": {
+    "sources": ["TikTok Analytics", "YouTube Studio", "Instagram Insights"],
+    "kpis": [
+      {"group":"Awareness","items":["Reach","Impressions","Views","Audience growth"]},
+      {"group":"Engagement","items":["Likes","Comments","Shares","Saves","Engagement rate"]},
+      {"group":"Traffic","items":["Link clicks","Website sessions","Click-through rate"]},
+      {"group":"Conversion","items":["Leads","Inquiries","Conversion rate"]},
+      {"group":"Retention","items":["Returning viewers","Repeat engagement"]}
+    ]
+  },
+  "reportStandard": [
+    "Reporting period","Data source","Total performance","Best-performing content",
+    "Worst-performing content","Comparison vs previous period","Key findings",
+    "Recommended actions","Experiments for the next period"
+  ]
+}

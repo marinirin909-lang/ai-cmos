@@ -1,0 +1,8 @@
+[
+  {"id":"A1","item":"Pre-launch execution (accounts · brand kit · film bank)","type":"TASK","due":"Dec 7","pending":true,"decided":null},
+  {"id":"A2","item":"Publishing policy — Option C (POL-PUB-001)","type":"POLICY","due":null,"pending":false,"decided":"APPROVED 2026-12-06"},
+  {"id":"A3","item":"Campaign BREAKOUT SZN v2","type":"CAMPAIGN","due":null,"pending":false,"decided":"APPROVED 2026-12-06"},
+  {"id":"A4","item":"Launch assets PR-001 / PR-002 / PR-003","type":"ASSETS","due":null,"pending":false,"decided":"APPROVED 2026-12-06"},
+  {"id":"A5","item":"Calendar v2 (launch Dec 8, 5 posts/week)","type":"CALENDAR","due":null,"pending":false,"decided":"APPROVED 2026-12-06"},
+  {"id":"A6","item":"Content strategy + research adoption","type":"STRATEGY","due":null,"pending":false,"decided":"APPROVED 2026-12-06"}
+]
